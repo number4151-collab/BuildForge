@@ -1,0 +1,2729 @@
+{
+  "version": 1,
+  "lastUpdated": "2026-12-04T22:47:24.460Z",
+  "components": [
+    {
+      "id": 1,
+      "name": "Ryzen 5 7600X",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 199.99,
+      "specs": "6 cores / 12 threads · AM5 · Zen 4",
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "baseClockGHz": 4.7,
+      "boostClockGHz": 5.3,
+      "cacheMB": 38
+    },
+    {
+      "id": 2,
+      "name": "Ryzen 5 9600X",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 249.99,
+      "specs": "6 cores / 12 threads · AM5 · Zen 5",
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "baseClockGHz": 3.9,
+      "boostClockGHz": 5.4,
+      "cacheMB": 38
+    },
+    {
+      "id": 3,
+      "name": "Ryzen 7 7700X",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 279.99,
+      "specs": "8 cores / 16 threads · AM5 · Zen 4",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseClockGHz": 4.5,
+      "boostClockGHz": 5.4,
+      "cacheMB": 40
+    },
+    {
+      "id": 4,
+      "name": "Ryzen 7 7800X3D",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 349.99,
+      "specs": "8 cores / 16 threads · AM5 · 3D V-Cache",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseClockGHz": 4.2,
+      "boostClockGHz": 5,
+      "cacheMB": 104
+    },
+    {
+      "id": 5,
+      "name": "Ryzen 7 9800X3D",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 479.99,
+      "specs": "8 cores / 16 threads · AM5 · Zen 5 · 3D V-Cache",
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "baseClockGHz": 4.7,
+      "boostClockGHz": 5.2,
+      "cacheMB": 104
+    },
+    {
+      "id": 6,
+      "name": "Ryzen 9 9900X",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 399.99,
+      "specs": "12 cores / 24 threads · AM5 · Zen 5",
+      "socket": "AM5",
+      "cores": 12,
+      "threads": 24,
+      "baseClockGHz": 4.4,
+      "boostClockGHz": 5.6,
+      "cacheMB": 76
+    },
+    {
+      "id": 7,
+      "name": "Ryzen 9 9950X",
+      "brand": "AMD",
+      "category": "CPU",
+      "price": 549.99,
+      "specs": "16 cores / 32 threads · AM5 · Zen 5",
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "baseClockGHz": 4.3,
+      "boostClockGHz": 5.7,
+      "cacheMB": 80
+    },
+    {
+      "id": 8,
+      "name": "Core i5-14600K",
+      "brand": "Intel",
+      "category": "CPU",
+      "price": 249.99,
+      "specs": "14 cores / 20 threads · LGA1700",
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 20,
+      "baseClockGHz": 3.5,
+      "boostClockGHz": 5.3,
+      "cacheMB": 24
+    },
+    {
+      "id": 9,
+      "name": "Core i7-14700K",
+      "brand": "Intel",
+      "category": "CPU",
+      "price": 349.99,
+      "specs": "20 cores / 28 threads · LGA1700",
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "baseClockGHz": 3.4,
+      "boostClockGHz": 5.6,
+      "cacheMB": 33
+    },
+    {
+      "id": 10,
+      "name": "Core Ultra 7 265K",
+      "brand": "Intel",
+      "category": "CPU",
+      "price": 299.99,
+      "specs": "20 cores / 20 threads · LGA1851 · Arrow Lake",
+      "socket": "LGA1851",
+      "cores": 20,
+      "threads": 20,
+      "baseClockGHz": 3.9,
+      "boostClockGHz": 5.5,
+      "cacheMB": 30
+    },
+    {
+      "id": 11,
+      "name": "Radeon RX 9060 XT 16GB",
+      "brand": "AMD",
+      "category": "GPU",
+      "price": 349.99,
+      "specs": "16 GB GDDR6 · RDNA 4",
+      "architecture": "RDNA 4",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boardPowerW": 160,
+      "recommendedPsu": 650
+    },
+    {
+      "id": 12,
+      "name": "Radeon RX 9070",
+      "brand": "AMD",
+      "category": "GPU",
+      "price": 599.99,
+      "specs": "16 GB GDDR6 · RDNA 4",
+      "architecture": "RDNA 4",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boardPowerW": 220,
+      "recommendedPsu": 650
+    },
+    {
+      "id": 13,
+      "name": "Radeon RX 9070 XT",
+      "brand": "AMD",
+      "category": "GPU",
+      "price": 699.99,
+      "specs": "16 GB GDDR6 · RDNA 4",
+      "architecture": "RDNA 4",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boardPowerW": 304,
+      "recommendedPsu": 750
+    },
+    {
+      "id": 14,
+      "name": "GeForce RTX 5060 Ti 16GB",
+      "brand": "NVIDIA",
+      "category": "GPU",
+      "price": 429.99,
+      "specs": "16 GB GDDR7 · Blackwell",
+      "architecture": "Blackwell",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boardPowerW": 180,
+      "recommendedPsu": 600
+    },
+    {
+      "id": 15,
+      "name": "GeForce RTX 5070",
+      "brand": "NVIDIA",
+      "category": "GPU",
+      "price": 549.99,
+      "specs": "12 GB GDDR7 · Blackwell",
+      "architecture": "Blackwell",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR7",
+      "boardPowerW": 250,
+      "recommendedPsu": 650
+    },
+    {
+      "id": 16,
+      "name": "GeForce RTX 5070 Ti",
+      "brand": "NVIDIA",
+      "category": "GPU",
+      "price": 749.99,
+      "specs": "16 GB GDDR7 · Blackwell",
+      "architecture": "Blackwell",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boardPowerW": 300,
+      "recommendedPsu": 750
+    },
+    {
+      "id": 17,
+      "name": "B650 Gaming Plus WiFi",
+      "brand": "MSI",
+      "category": "Motherboard",
+      "price": 159.99,
+      "specs": "AM5 · B650 · DDR5 · ATX",
+      "socket": "AM5",
+      "chipset": "B650",
+      "memoryType": "DDR5",
+      "maxMemoryGB": 256,
+      "memorySlots": 4,
+      "formFactor": "ATX"
+    },
+    {
+      "id": 18,
+      "name": "B650 AORUS ELITE AX",
+      "brand": "Gigabyte",
+      "category": "Motherboard",
+      "price": 179.99,
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "socket": "AM5",
+      "chipset": "B650",
+      "memoryType": "DDR5",
+      "maxMemoryGB": 256,
+      "memorySlots": 4,
+      "formFactor": "ATX",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-b650-aorus-elite-ax",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "name": "X870 Gaming Plus WiFi",
+      "brand": "MSI",
+      "category": "Motherboard",
+      "price": 229.99,
+      "specs": "AM5 · X870 · DDR5 · ATX",
+      "socket": "AM5",
+      "chipset": "X870",
+      "memoryType": "DDR5",
+      "maxMemoryGB": 256,
+      "memorySlots": 4,
+      "formFactor": "ATX"
+    },
+    {
+      "id": 20,
+      "name": "32 GB DDR5-6000",
+      "brand": "Corsair",
+      "category": "Memory",
+      "price": 94.99,
+      "specs": "2 x 16 GB · DDR5 · 6000 MT/s",
+      "memoryType": "DDR5"
+    },
+    {
+      "id": 21,
+      "name": "32 GB DDR5-6400",
+      "brand": "G.Skill",
+      "category": "Memory",
+      "price": 109.99,
+      "specs": "2 x 16 GB · DDR5 · 6400 MT/s",
+      "memoryType": "DDR5"
+    },
+    {
+      "id": 22,
+      "name": "64 GB DDR5-6000",
+      "brand": "G.Skill",
+      "category": "Memory",
+      "price": 179.99,
+      "specs": "2 x 32 GB · DDR5 · 6000 MT/s",
+      "memoryType": "DDR5"
+    },
+    {
+      "id": 23,
+      "name": "1 TB SN850X NVMe SSD",
+      "brand": "Western Digital",
+      "category": "Storage",
+      "price": 89.99,
+      "specs": "1 TB · M.2 · PCIe 4.0"
+    },
+    {
+      "id": 24,
+      "name": "2 TB SN850X NVMe SSD",
+      "brand": "Western Digital",
+      "category": "Storage",
+      "price": 129.99,
+      "specs": "2 TB · M.2 · PCIe 4.0"
+    },
+    {
+      "id": 25,
+      "name": "2 TB 990 PRO NVMe SSD",
+      "brand": "Samsung",
+      "category": "Storage",
+      "price": 159.99,
+      "specs": "2 TB · M.2 · PCIe 4.0"
+    },
+    {
+      "id": 26,
+      "name": "RM750e",
+      "brand": "Corsair",
+      "category": "Power Supply",
+      "price": 99.99,
+      "specs": "750 W · 80+ Gold · Modular",
+      "wattage": 750
+    },
+    {
+      "id": 27,
+      "name": "RM850e",
+      "brand": "Corsair",
+      "category": "Power Supply",
+      "price": 119.99,
+      "specs": "850 W · 80+ Gold · Modular",
+      "wattage": 850
+    },
+    {
+      "id": 28,
+      "name": "Focus GX-650",
+      "brand": "Seasonic",
+      "category": "Power Supply",
+      "price": 89.99,
+      "specs": "650 W · 80+ Gold · Modular",
+      "wattage": 650
+    },
+    {
+      "id": 29,
+      "name": "Focus GX-1000",
+      "brand": "Seasonic",
+      "category": "Power Supply",
+      "price": 159.99,
+      "specs": "1000 W · 80+ Gold · Modular",
+      "wattage": 1000
+    },
+    {
+      "id": 30,
+      "name": "Airflow Mid-Tower",
+      "brand": "BuildForge Demo",
+      "category": "Case",
+      "price": 89.99,
+      "specs": "ATX · Mesh front panel",
+      "supportedFormFactors": [
+        "ATX",
+        "Micro-ATX",
+        "Mini-ITX"
+      ]
+    },
+    {
+      "id": 31,
+      "name": "Compact Micro-ATX Case",
+      "brand": "BuildForge Demo",
+      "category": "Case",
+      "price": 69.99,
+      "specs": "Micro-ATX · Compact airflow design",
+      "supportedFormFactors": [
+        "Micro-ATX",
+        "Mini-ITX"
+      ]
+    },
+    {
+      "id": 32,
+      "name": "Radeon RX 9070 XT Taichi 16GB OC",
+      "brand": "ASRock",
+      "specs": "16 GB · GDDR6 · 340 W · 330 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-taichi-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.1,
+      "boardPowerW": 340,
+      "tdpW": 340,
+      "recommendedPsu": 850,
+      "lengthMm": 330,
+      "widthMm": 140,
+      "slotWidth": 3,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 33,
+      "name": "PRIME GeForce RTX 5070 OC Edition",
+      "brand": "ASUS",
+      "specs": "12 GB · GDDR7 · 250 W · 304 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-prime-5070-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.557,
+      "boardPowerW": 250,
+      "tdpW": 250,
+      "recommendedPsu": 750,
+      "lengthMm": 304,
+      "widthMm": 126,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 34,
+      "name": "Prime Radeon RX 9070 XT OC Edition",
+      "brand": "ASUS",
+      "specs": "16 GB · GDDR6 · 317 W · 312 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-prime-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.01,
+      "boardPowerW": 317,
+      "tdpW": 317,
+      "recommendedPsu": 750,
+      "lengthMm": 312,
+      "widthMm": 130,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 35,
+      "name": "ProArt GeForce RTX 4080 SUPER",
+      "brand": "ASUS",
+      "specs": "16 GB · GDDR6X · 320 W · 300 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-proart-4080-super",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.55,
+      "boardPowerW": 320,
+      "tdpW": 320,
+      "recommendedPsu": 850,
+      "lengthMm": 300,
+      "widthMm": 120,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 36,
+      "name": "ROG Astral GeForce RTX 5090 OC Edition",
+      "brand": "ASUS",
+      "specs": "32 GB · GDDR7 · 600 W · 357.6 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-astral-5090-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 32,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.58,
+      "boardPowerW": 600,
+      "tdpW": 600,
+      "recommendedPsu": 1000,
+      "lengthMm": 357.6,
+      "widthMm": 149.3,
+      "slotWidth": 3.8,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 37,
+      "name": "ROG Strix GeForce RTX 4090",
+      "brand": "ASUS",
+      "specs": "24 GB · GDDR6X · 450 W · 357.6 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-4090",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.52,
+      "boardPowerW": 450,
+      "tdpW": 450,
+      "recommendedPsu": 1000,
+      "lengthMm": 357.6,
+      "widthMm": 149.3,
+      "slotWidth": 3.5,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 38,
+      "name": "ROG Strix GeForce RTX 4090 OC Edition",
+      "brand": "ASUS",
+      "specs": "24 GB · GDDR6X · 500 W · 357.6 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-4090-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.61,
+      "boardPowerW": 500,
+      "tdpW": 500,
+      "recommendedPsu": 1000,
+      "lengthMm": 357.6,
+      "widthMm": 149.3,
+      "slotWidth": 3.5,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 39,
+      "name": "TUF Gaming GeForce RTX 4090 OC Edition",
+      "brand": "ASUS",
+      "specs": "24 GB · GDDR6X · 450 W · 348.2 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-4090-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.565,
+      "boardPowerW": 450,
+      "tdpW": 450,
+      "recommendedPsu": 850,
+      "lengthMm": 348.2,
+      "widthMm": 150,
+      "slotWidth": 3.65,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 40,
+      "name": "TUF Gaming GeForce RTX 5070 Ti OC Edition",
+      "brand": "ASUS",
+      "specs": "16 GB · GDDR7 · 300 W · 329 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-5070-ti-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.588,
+      "boardPowerW": 300,
+      "tdpW": 300,
+      "recommendedPsu": 850,
+      "lengthMm": 329,
+      "widthMm": 140,
+      "slotWidth": 3.13,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 41,
+      "name": "TUF Gaming GeForce RTX 5080 OC Edition",
+      "brand": "ASUS",
+      "specs": "16 GB · GDDR7 · 360 W · 348 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-5080-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.7,
+      "boardPowerW": 360,
+      "tdpW": 360,
+      "recommendedPsu": 850,
+      "lengthMm": 348,
+      "widthMm": 146,
+      "slotWidth": 3.6,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 42,
+      "name": "TUF Gaming Radeon RX 9070 XT OC Edition",
+      "brand": "ASUS",
+      "specs": "16 GB · GDDR6 · 332 W · 330 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.06,
+      "boardPowerW": 332,
+      "tdpW": 332,
+      "recommendedPsu": 850,
+      "lengthMm": 330,
+      "widthMm": 140,
+      "slotWidth": 3.13,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 43,
+      "name": "GeForce RTX 4090 GAMING OC 24G",
+      "brand": "Gigabyte",
+      "specs": "24 GB · GDDR6X · 450 W · 340 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-gaming-4090-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.535,
+      "boardPowerW": 450,
+      "tdpW": 450,
+      "recommendedPsu": 1000,
+      "lengthMm": 340,
+      "widthMm": 150.2,
+      "slotWidth": 3.7,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 44,
+      "name": "Radeon RX 9070 XT GAMING OC 16G",
+      "brand": "Gigabyte",
+      "specs": "16 GB · GDDR6 · 330 W · 288 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-gaming-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.06,
+      "boardPowerW": 330,
+      "tdpW": 330,
+      "recommendedPsu": 850,
+      "lengthMm": 288,
+      "widthMm": 132,
+      "slotWidth": 2.76,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 45,
+      "name": "Arc B580 Limited Edition",
+      "brand": "Intel",
+      "specs": "12 GB · GDDR6 · 190 W · 272 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "intel-b580-limited-edition",
+      "category": "GPU",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.67,
+      "boardPowerW": 190,
+      "tdpW": 190,
+      "recommendedPsu": 600,
+      "lengthMm": 272,
+      "widthMm": 115,
+      "slotWidth": 2,
+      "powerConnectors": [
+        "1x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 46,
+      "name": "GeForce RTX 5080 16G GAMING TRIO OC",
+      "brand": "MSI",
+      "specs": "16 GB · GDDR7 · 360 W · 338 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-gaming-trio-5080-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.7,
+      "boardPowerW": 360,
+      "tdpW": 360,
+      "recommendedPsu": 850,
+      "lengthMm": 338,
+      "widthMm": 140,
+      "slotWidth": 2.46,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 47,
+      "name": "GeForce RTX 5090 32G GAMING TRIO OC",
+      "brand": "MSI",
+      "specs": "32 GB · GDDR7 · 575 W · 359 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-gaming-trio-5090-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 32,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.482,
+      "boardPowerW": 575,
+      "tdpW": 575,
+      "recommendedPsu": 1000,
+      "lengthMm": 359,
+      "widthMm": 149,
+      "slotWidth": 3.44,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 48,
+      "name": "GeForce RTX 4090 GAMING X TRIO 24G",
+      "brand": "MSI",
+      "specs": "24 GB · GDDR6X · 450 W · 337 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-gaming-x-trio-4090",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.595,
+      "boardPowerW": 450,
+      "tdpW": 450,
+      "recommendedPsu": 850,
+      "lengthMm": 337,
+      "widthMm": 140,
+      "slotWidth": 3.79,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 49,
+      "name": "GeForce RTX 4090 SUPRIM X 24G",
+      "brand": "MSI",
+      "specs": "24 GB · GDDR6X · 480 W · 336 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-suprim-x-4090",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.625,
+      "boardPowerW": 480,
+      "tdpW": 480,
+      "recommendedPsu": 1000,
+      "lengthMm": 336,
+      "widthMm": 142,
+      "slotWidth": 3.84,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 50,
+      "name": "GeForce RTX 4070 SUPER 12G VENTUS 2X OC",
+      "brand": "MSI",
+      "specs": "12 GB · GDDR6X · 220 W · 242 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-ventus-2x-4070-super-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR6X",
+      "boostClockGHz": 2.505,
+      "boardPowerW": 220,
+      "tdpW": 220,
+      "recommendedPsu": 650,
+      "lengthMm": 242,
+      "widthMm": 125,
+      "slotWidth": 2.12,
+      "powerConnectors": [
+        "1x 12VHPWR"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 51,
+      "name": "GeForce RTX 5060 Ti 16G VENTUS 2X OC PLUS",
+      "brand": "MSI",
+      "specs": "16 GB · GDDR7 · 180 W · 227 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-ventus-2x-5060-ti-16-gb-oc-plus",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.602,
+      "boardPowerW": 180,
+      "tdpW": 180,
+      "recommendedPsu": 600,
+      "lengthMm": 227,
+      "widthMm": 126,
+      "slotWidth": 2.02,
+      "powerConnectors": [
+        "1x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 52,
+      "name": "GeForce RTX 5070 12G VENTUS 2X OC",
+      "brand": "MSI",
+      "specs": "12 GB · GDDR7 · 250 W · 236 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-ventus-2x-5070-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.542,
+      "boardPowerW": 250,
+      "tdpW": 250,
+      "recommendedPsu": 650,
+      "lengthMm": 236,
+      "widthMm": 126,
+      "slotWidth": 2.46,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 53,
+      "name": "GeForce RTX 5070 Ti 16G VENTUS 3X OC",
+      "brand": "MSI",
+      "specs": "16 GB · GDDR7 · 300 W · 303 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-ventus-3x-5070-ti-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.482,
+      "boardPowerW": 300,
+      "tdpW": 300,
+      "recommendedPsu": 750,
+      "lengthMm": 303,
+      "widthMm": 121,
+      "slotWidth": 2.41,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 54,
+      "name": "GeForce RTX 5070 Founders Edition",
+      "brand": "NVIDIA",
+      "specs": "12 GB · GDDR7 · 250 W · 242 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "nvidia-5070-founders-edition",
+      "category": "GPU",
+      "gpuMemoryGB": 12,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.51,
+      "boardPowerW": 250,
+      "tdpW": 250,
+      "recommendedPsu": 650,
+      "lengthMm": 242,
+      "widthMm": 112,
+      "slotWidth": 2,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 55,
+      "name": "GeForce RTX 5080 Founders Edition",
+      "brand": "NVIDIA",
+      "specs": "16 GB · GDDR7 · 360 W · 304 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "nvidia-5080-founders-edition",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.62,
+      "boardPowerW": 360,
+      "tdpW": 360,
+      "recommendedPsu": 850,
+      "lengthMm": 304,
+      "widthMm": 137,
+      "slotWidth": 2,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 56,
+      "name": "GeForce RTX 5090 Founders Edition",
+      "brand": "NVIDIA",
+      "specs": "32 GB · GDDR7 · 575 W · 304 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "nvidia-5090-founders-edition",
+      "category": "GPU",
+      "gpuMemoryGB": 32,
+      "gpuMemoryType": "GDDR7",
+      "boostClockGHz": 2.41,
+      "boardPowerW": 575,
+      "tdpW": 575,
+      "recommendedPsu": 1000,
+      "lengthMm": 304,
+      "widthMm": 137,
+      "slotWidth": 2,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 57,
+      "name": "Hellhound AMD Radeon RX 9070 XT 16GB GDDR6",
+      "brand": "PowerColor",
+      "specs": "16 GB · GDDR6 · 317 W · 340 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "powercolor-hellhound-9070-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.01,
+      "boardPowerW": 317,
+      "tdpW": 317,
+      "recommendedPsu": 800,
+      "lengthMm": 340,
+      "widthMm": 128,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 58,
+      "name": "Reaper AMD Radeon RX 9070 XT 16GB GDDR6",
+      "brand": "PowerColor",
+      "specs": "16 GB · GDDR6 · 304 W · 304 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "powercolor-reaper-9070-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.97,
+      "boardPowerW": 304,
+      "tdpW": 304,
+      "recommendedPsu": 750,
+      "lengthMm": 304,
+      "widthMm": 111,
+      "slotWidth": 2,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 59,
+      "name": "Red Devil AMD Radeon RX 9070 XT 16GB GDDR6",
+      "brand": "PowerColor",
+      "specs": "16 GB · GDDR6 · 330 W · 352 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "powercolor-red-devil-9070-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.06,
+      "boardPowerW": 330,
+      "tdpW": 330,
+      "recommendedPsu": 900,
+      "lengthMm": 352,
+      "widthMm": 132,
+      "slotWidth": 3,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 60,
+      "name": "NITRO+ AMD Radeon RX 7900 XTX Vapor-X 24GB",
+      "brand": "Sapphire",
+      "specs": "24 GB · GDDR6 · 420 W · 320 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-nitro-7900-xtx-vapor-x",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.68,
+      "boardPowerW": 420,
+      "tdpW": 420,
+      "recommendedPsu": 800,
+      "lengthMm": 320,
+      "widthMm": 135.8,
+      "slotWidth": 3.5,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 61,
+      "name": "NITRO+ AMD Radeon RX 9070 XT OC",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 330 W · 330.8 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-nitro-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.06,
+      "boardPowerW": 330,
+      "tdpW": 330,
+      "recommendedPsu": 850,
+      "lengthMm": 330.8,
+      "widthMm": 128.5,
+      "slotWidth": 3.2,
+      "powerConnectors": [
+        "1x 12V-2x6"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 62,
+      "name": "PULSE AMD Radeon RX 7800 XT 16GB",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 266 W · 280 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pulse-7800-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.43,
+      "boardPowerW": 266,
+      "tdpW": 266,
+      "recommendedPsu": 700,
+      "lengthMm": 280,
+      "widthMm": 128.8,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 63,
+      "name": "PULSE AMD Radeon RX 7900 XTX 24GB",
+      "brand": "Sapphire",
+      "specs": "24 GB · GDDR6 · 370 W · 313 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pulse-7900-xtx",
+      "category": "GPU",
+      "gpuMemoryGB": 24,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.525,
+      "boardPowerW": 370,
+      "tdpW": 370,
+      "recommendedPsu": 800,
+      "lengthMm": 313,
+      "widthMm": 133.8,
+      "slotWidth": 2.7,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 64,
+      "name": "PULSE AMD Radeon RX 9060 XT OC 16GB",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 170 W · 240 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pulse-9060-xt-16-gb-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.29,
+      "boardPowerW": 170,
+      "tdpW": 170,
+      "recommendedPsu": 450,
+      "lengthMm": 240,
+      "widthMm": 111.3,
+      "slotWidth": 2.3,
+      "powerConnectors": [
+        "1x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 65,
+      "name": "PULSE AMD Radeon RX 9070",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 220 W · 280 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pulse-9070",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.52,
+      "boardPowerW": 220,
+      "tdpW": 220,
+      "recommendedPsu": 650,
+      "lengthMm": 280,
+      "widthMm": 120.3,
+      "slotWidth": 2.5,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 66,
+      "name": "PULSE AMD Radeon RX 9070 XT",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 304 W · 320 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pulse-9070-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.97,
+      "boardPowerW": 304,
+      "tdpW": 304,
+      "recommendedPsu": 750,
+      "lengthMm": 320,
+      "widthMm": 120.3,
+      "slotWidth": 3,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 67,
+      "name": "PURE AMD Radeon RX 9070 XT OC",
+      "brand": "Sapphire",
+      "specs": "16 GB · GDDR6 · 317 W · 320 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "sapphire-pure-9070-xt-oc",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.01,
+      "boardPowerW": 317,
+      "tdpW": 317,
+      "recommendedPsu": 750,
+      "lengthMm": 320,
+      "widthMm": 120.3,
+      "slotWidth": 3,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 68,
+      "name": "Mercury AMD Radeon RX 9070XT OC Magnetic Air Edition with RGB",
+      "brand": "XFX",
+      "specs": "16 GB · GDDR6 · 340 W · 360 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "xfx-mercury-9070-xt-oc-magnetic-air",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 3.1,
+      "boardPowerW": 340,
+      "tdpW": 340,
+      "recommendedPsu": 800,
+      "lengthMm": 360,
+      "widthMm": 155,
+      "slotWidth": 3.5,
+      "powerConnectors": [
+        "3x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 69,
+      "name": "Swift AMD Radeon RX 9070XT Triple Fan Gaming Edition",
+      "brand": "XFX",
+      "specs": "16 GB · GDDR6 · 304 W · 325 mm long",
+      "source": "GPU Ninja",
+      "sourceSlug": "xfx-swift-9070-xt",
+      "category": "GPU",
+      "gpuMemoryGB": 16,
+      "gpuMemoryType": "GDDR6",
+      "boostClockGHz": 2.97,
+      "boardPowerW": 304,
+      "tdpW": 304,
+      "recommendedPsu": 800,
+      "lengthMm": 325,
+      "widthMm": 150,
+      "slotWidth": 3.5,
+      "powerConnectors": [
+        "2x 8-pin"
+      ],
+      "coolingType": "air-open"
+    },
+    {
+      "id": 70,
+      "name": "Dark Base 701",
+      "brand": "be quiet!",
+      "specs": "mid-tower · GPU clearance: 430 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "be-quiet-dark-base-701",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 430,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7,
+      "verticalMountSlots": 3
+    },
+    {
+      "id": 71,
+      "name": "Shadow Base 800 DX",
+      "brand": "be quiet!",
+      "specs": "mid-tower · GPU clearance: 430 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "be-quiet-shadow-base-800-dx",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 430,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 72,
+      "name": "HAF 700 EVO",
+      "brand": "Cooler Master",
+      "specs": "full-tower · GPU clearance: 490 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "cooler-master-haf-700-evo",
+      "category": "Case",
+      "caseFormFactor": "full-tower",
+      "maxGpuLengthMm": 490,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8,
+      "verticalMountSlots": 3
+    },
+    {
+      "id": 73,
+      "name": "MasterFrame 700",
+      "brand": "Cooler Master",
+      "specs": "open-frame · GPU clearance: 450 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "cooler-master-masterframe-700",
+      "category": "Case",
+      "caseFormFactor": "open-frame",
+      "maxGpuLengthMm": 450,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8
+    },
+    {
+      "id": 74,
+      "name": "2500X",
+      "brand": "Corsair",
+      "specs": "mid-tower · GPU clearance: 400 mm · 4 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "corsair-2500x",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 400,
+      "maxGpuSlots": 4,
+      "expansionSlots": 4
+    },
+    {
+      "id": 75,
+      "name": "4000D Airflow",
+      "brand": "Corsair",
+      "specs": "mid-tower · GPU clearance: 360 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "corsair-4000d-airflow",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 360,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7,
+      "verticalMountSlots": 2
+    },
+    {
+      "id": 76,
+      "name": "5000D Airflow",
+      "brand": "Corsair",
+      "specs": "mid-tower · GPU clearance: 420 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "corsair-5000d-airflow",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 420,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7,
+      "verticalMountSlots": 2
+    },
+    {
+      "id": 77,
+      "name": "7000D Airflow",
+      "brand": "Corsair",
+      "specs": "full-tower · GPU clearance: 450 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "corsair-7000d-airflow",
+      "category": "Case",
+      "caseFormFactor": "full-tower",
+      "maxGpuLengthMm": 450,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8,
+      "verticalMountSlots": 3
+    },
+    {
+      "id": 78,
+      "name": "Meshify 2",
+      "brand": "Fractal Design",
+      "specs": "mid-tower · GPU clearance: 491 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "fractal-design-meshify-2",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 491,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7,
+      "verticalMountSlots": 2
+    },
+    {
+      "id": 79,
+      "name": "North",
+      "brand": "Fractal Design",
+      "specs": "mid-tower · GPU clearance: 355 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "fractal-design-north",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 355,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 80,
+      "name": "North XL",
+      "brand": "Fractal Design",
+      "specs": "full-tower · GPU clearance: 413 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "fractal-design-north-xl",
+      "category": "Case",
+      "caseFormFactor": "full-tower",
+      "maxGpuLengthMm": 413,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 81,
+      "name": "Pop Air",
+      "brand": "Fractal Design",
+      "specs": "mid-tower · GPU clearance: 405 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "fractal-design-pop-air",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 405,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 82,
+      "name": "Torrent",
+      "brand": "Fractal Design",
+      "specs": "mid-tower · GPU clearance: 461 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "fractal-design-torrent",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 461,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 83,
+      "name": "D31 MESH",
+      "brand": "Jonsbo",
+      "specs": "mini-tower · GPU clearance: 400 mm · 4 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "jonsbo-d31-mesh",
+      "category": "Case",
+      "caseFormFactor": "mini-tower",
+      "maxGpuLengthMm": 400,
+      "maxGpuSlots": 4,
+      "expansionSlots": 4
+    },
+    {
+      "id": 84,
+      "name": "A3-mATX",
+      "brand": "Lian Li",
+      "specs": "small-form-factor · GPU clearance: 415 mm · 4 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "lian-li-a3-matx",
+      "category": "Case",
+      "caseFormFactor": "small-form-factor",
+      "maxGpuLengthMm": 415,
+      "maxGpuSlots": 4,
+      "expansionSlots": 4
+    },
+    {
+      "id": 85,
+      "name": "Lancool 216",
+      "brand": "Lian Li",
+      "specs": "mid-tower · GPU clearance: 392 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "lian-li-lancool-216",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 392,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 86,
+      "name": "Lancool III",
+      "brand": "Lian Li",
+      "specs": "mid-tower · GPU clearance: 435 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "lian-li-lancool-iii",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 435,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8
+    },
+    {
+      "id": 87,
+      "name": "O11 Dynamic EVO XL",
+      "brand": "Lian Li",
+      "specs": "full-tower · GPU clearance: 460 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "lian-li-o11-dynamic-evo-xl",
+      "category": "Case",
+      "caseFormFactor": "full-tower",
+      "maxGpuLengthMm": 460,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8
+    },
+    {
+      "id": 88,
+      "name": "O11 Vision",
+      "brand": "Lian Li",
+      "specs": "mid-tower · GPU clearance: 430 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "lian-li-o11-vision",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 430,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 89,
+      "name": "H5 Flow (2024)",
+      "brand": "NZXT",
+      "specs": "mid-tower · GPU clearance: 410 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "nzxt-h5-flow-2024",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 410,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 90,
+      "name": "H6 Flow",
+      "brand": "NZXT",
+      "specs": "mid-tower · GPU clearance: 365 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "nzxt-h6-flow",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 365,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 91,
+      "name": "H7 Flow (2024)",
+      "brand": "NZXT",
+      "specs": "mid-tower · GPU clearance: 410 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "nzxt-h7-flow-2024",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 410,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 92,
+      "name": "H9 Flow (2025)",
+      "brand": "NZXT",
+      "specs": "mid-tower · GPU clearance: 459 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "nzxt-h9-flow-2025",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 459,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7
+    },
+    {
+      "id": 93,
+      "name": "NV5",
+      "brand": "Phanteks",
+      "specs": "mid-tower · GPU clearance: 440 mm · 7 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "phanteks-nv5",
+      "category": "Case",
+      "caseFormFactor": "mid-tower",
+      "maxGpuLengthMm": 440,
+      "maxGpuSlots": 7,
+      "expansionSlots": 7,
+      "verticalMountSlots": 3
+    },
+    {
+      "id": 94,
+      "name": "NV7",
+      "brand": "Phanteks",
+      "specs": "full-tower · GPU clearance: 450 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "phanteks-nv7",
+      "category": "Case",
+      "caseFormFactor": "full-tower",
+      "maxGpuLengthMm": 450,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8,
+      "verticalMountSlots": 3
+    },
+    {
+      "id": 95,
+      "name": "Meshroom D",
+      "brand": "SSUPD",
+      "specs": "small-form-factor · GPU clearance: 325 mm · 3 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "ssupd-meshroom-d",
+      "category": "Case",
+      "caseFormFactor": "small-form-factor",
+      "maxGpuLengthMm": 325,
+      "maxGpuSlots": 3,
+      "expansionSlots": 3
+    },
+    {
+      "id": 96,
+      "name": "Core P3 TG Pro",
+      "brand": "Thermaltake",
+      "specs": "open-frame · GPU clearance: 450 mm · 8 GPU slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "thermaltake-core-p3-tg-pro",
+      "category": "Case",
+      "caseFormFactor": "open-frame",
+      "maxGpuLengthMm": 450,
+      "maxGpuSlots": 8,
+      "expansionSlots": 8,
+      "verticalMountSlots": 4
+    },
+    {
+      "id": 97,
+      "name": "B650M Pro RS",
+      "brand": "ASRock",
+      "specs": "AM5 · Micro-ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-b650m-pro-rs",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "Micro-ATX",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 98,
+      "name": "TRX50 WS",
+      "brand": "ASRock",
+      "specs": "sTR5 · E-ATX · 5 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-trx50-ws",
+      "category": "Motherboard",
+      "socket": "sTR5",
+      "formFactor": "E-ATX",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 99,
+      "name": "X870 Steel Legend WiFi",
+      "brand": "ASRock",
+      "specs": "AM5 · ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-x870-steel-legend-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 100,
+      "name": "X870E Taichi",
+      "brand": "ASRock",
+      "specs": "AM5 · E-ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-x870e-taichi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "E-ATX",
+      "pcieSlots": [
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 101,
+      "name": "Z890 Taichi",
+      "brand": "ASRock",
+      "specs": "LGA1851 · ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asrock-z890-taichi",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "name": "Pro WS TRX50-SAGE WIFI",
+      "brand": "ASUS",
+      "specs": "sTR5 · ssi-ceb · 5 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-pro-ws-trx50-sage-wifi",
+      "category": "Motherboard",
+      "socket": "sTR5",
+      "formFactor": "ssi-ceb",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 103,
+      "name": "Pro WS W790-ACE",
+      "brand": "ASUS",
+      "specs": "LGA4677 · ssi-ceb · 5 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-pro-ws-w790-ace",
+      "category": "Motherboard",
+      "socket": "LGA4677",
+      "formFactor": "ssi-ceb",
+      "pcieSlots": [
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 104,
+      "name": "Pro WS W790E-SAGE SE",
+      "brand": "ASUS",
+      "specs": "LGA4677 · ssi-eeb · 7 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-pro-ws-w790e-sage-se",
+      "category": "Motherboard",
+      "socket": "LGA4677",
+      "formFactor": "ssi-eeb",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 105,
+      "name": "Pro WS WRX90E-SAGE SE",
+      "brand": "ASUS",
+      "specs": "sTR5 · ssi-eeb · 7 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-pro-ws-wrx90e-sage-se",
+      "category": "Motherboard",
+      "socket": "sTR5",
+      "formFactor": "ssi-eeb",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 106,
+      "name": "ProArt X870E-CREATOR WIFI",
+      "brand": "ASUS",
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-proart-x870e-creator-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 107,
+      "name": "ProArt Z890-CREATOR WIFI",
+      "brand": "ASUS",
+      "specs": "LGA1851 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-proart-z890-creator-wifi",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 108,
+      "name": "ROG CROSSHAIR X870E HERO",
+      "brand": "ASUS",
+      "specs": "AM5 · ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-crosshair-x870e-hero",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 109,
+      "name": "ROG MAXIMUS Z890 HERO",
+      "brand": "ASUS",
+      "specs": "LGA1851 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-maximus-z890-hero",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 110,
+      "name": "ROG STRIX B550-F GAMING WIFI II",
+      "brand": "ASUS",
+      "specs": "AM4 · ATX · 5 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-b550-f-gaming-wifi-ii",
+      "category": "Motherboard",
+      "socket": "AM4",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 4,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 3
+        },
+        {
+          "position": 6,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 7,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 111,
+      "name": "ROG STRIX B850-I GAMING WIFI",
+      "brand": "ASUS",
+      "specs": "AM5 · Mini-ITX · 1 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-b850-i-gaming-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "Mini-ITX",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 112,
+      "name": "ROG STRIX B860-I GAMING WIFI",
+      "brand": "ASUS",
+      "specs": "LGA1851 · Mini-ITX · 1 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-b860-i-gaming-wifi",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "Mini-ITX",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        }
+      ]
+    },
+    {
+      "id": 113,
+      "name": "ROG STRIX X870E-E GAMING WIFI",
+      "brand": "ASUS",
+      "specs": "AM5 · ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-x870e-e-gaming-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 3,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 114,
+      "name": "ROG STRIX Z790-E GAMING WIFI II",
+      "brand": "ASUS",
+      "specs": "LGA1700 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-rog-strix-z790-e-gaming-wifi-ii",
+      "category": "Motherboard",
+      "socket": "LGA1700",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 115,
+      "name": "TUF GAMING B650-PLUS WIFI",
+      "brand": "ASUS",
+      "specs": "AM5 · ATX · 4 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-b650-plus-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 4,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 4
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 116,
+      "name": "TUF GAMING X870-PLUS WIFI",
+      "brand": "ASUS",
+      "specs": "AM5 · ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "asus-tuf-gaming-x870-plus-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 117,
+      "name": "TRX50 AERO D",
+      "brand": "Gigabyte",
+      "specs": "sTR5 · E-ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-trx50-aero-d",
+      "category": "Motherboard",
+      "socket": "sTR5",
+      "formFactor": "E-ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 118,
+      "name": "X570S AORUS MASTER",
+      "brand": "Gigabyte",
+      "specs": "AM4 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-x570s-aorus-master",
+      "category": "Motherboard",
+      "socket": "AM4",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 119,
+      "name": "X870 AORUS ELITE WIFI7",
+      "brand": "Gigabyte",
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-x870-aorus-elite-wifi7",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "name": "X870E AORUS MASTER",
+      "brand": "Gigabyte",
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-x870e-aorus-master",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "name": "Z790 AORUS ELITE AX",
+      "brand": "Gigabyte",
+      "specs": "LGA1700 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-z790-aorus-elite-ax",
+      "category": "Motherboard",
+      "socket": "LGA1700",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 122,
+      "name": "Z890 AORUS ELITE WIFI7",
+      "brand": "Gigabyte",
+      "specs": "LGA1851 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "gigabyte-z890-aorus-elite-wifi7",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 123,
+      "name": "B850 GAMING PLUS WIFI",
+      "brand": "MSI",
+      "specs": "AM5 · ATX · 4 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-b850-gaming-plus-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 124,
+      "name": "MAG B550 TOMAHAWK",
+      "brand": "MSI",
+      "specs": "AM4 · ATX · 4 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mag-b550-tomahawk",
+      "category": "Motherboard",
+      "socket": "AM4",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 4,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 3
+        },
+        {
+          "position": 7,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 125,
+      "name": "MAG B650M MORTAR WIFI",
+      "brand": "MSI",
+      "specs": "AM5 · Micro-ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mag-b650m-mortar-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "Micro-ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 4
+        },
+        {
+          "position": 3,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 4,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 126,
+      "name": "MAG B760M MORTAR WIFI II",
+      "brand": "MSI",
+      "specs": "LGA1700 · Micro-ATX · 2 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mag-b760m-mortar-wifi-ii",
+      "category": "Motherboard",
+      "socket": "LGA1700",
+      "formFactor": "Micro-ATX",
+      "pcieSlots": [
+        {
+          "position": 1,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 4,
+          "electricalLanes": 4,
+          "pcieGen": 3
+        }
+      ]
+    },
+    {
+      "id": 127,
+      "name": "MAG X870 TOMAHAWK WIFI",
+      "brand": "MSI",
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mag-x870-tomahawk-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 128,
+      "name": "MAG Z890 TOMAHAWK WIFI",
+      "brand": "MSI",
+      "specs": "LGA1851 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mag-z890-tomahawk-wifi",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 129,
+      "name": "MPG X870E CARBON WIFI",
+      "brand": "MSI",
+      "specs": "AM5 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mpg-x870e-carbon-wifi",
+      "category": "Motherboard",
+      "socket": "AM5",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 130,
+      "name": "MPG Z890 CARBON WIFI",
+      "brand": "MSI",
+      "specs": "LGA1851 · ATX · 3 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-mpg-z890-carbon-wifi",
+      "category": "Motherboard",
+      "socket": "LGA1851",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 6,
+          "physicalLanes": 16,
+          "electricalLanes": 8,
+          "pcieGen": 5
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        }
+      ]
+    },
+    {
+      "id": 131,
+      "name": "PRO Z790-P WIFI",
+      "brand": "MSI",
+      "specs": "LGA1700 · ATX · 4 PCIe slots",
+      "source": "GPU Ninja",
+      "sourceSlug": "msi-pro-z790-p-wifi",
+      "category": "Motherboard",
+      "socket": "LGA1700",
+      "formFactor": "ATX",
+      "pcieSlots": [
+        {
+          "position": 2,
+          "physicalLanes": 16,
+          "electricalLanes": 16,
+          "pcieGen": 5
+        },
+        {
+          "position": 4,
+          "physicalLanes": 1,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        },
+        {
+          "position": 5,
+          "physicalLanes": 16,
+          "electricalLanes": 4,
+          "pcieGen": 4
+        },
+        {
+          "position": 7,
+          "physicalLanes": 16,
+          "electricalLanes": 1,
+          "pcieGen": 3
+        }
+      ]
+    }
+  ]
+}

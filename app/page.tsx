@@ -25,26 +25,6 @@ const features = [
 export default function Home() {
   return (
     <main className="min-h-screen bg-[#101318] text-white">
-      <nav className="border-b border-white/10">
-        <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-5">
-          <a href="/" className="text-2xl font-bold tracking-tight">
-            Build<span className="text-blue-500">Forge</span>
-          </a>
-
-          <div className="hidden gap-8 text-sm text-gray-400 md:flex">
-            <a href="#features" className="hover:text-white">Features</a>
-            <a href="/builder" className="hover:text-white">PC Builder</a>
-            <a href="/compare" className="hover:text-white">Compare</a>
-          </div>
-
-          <a
-            href="/builder"
-            className="rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold hover:bg-blue-500"
-          >
-            Start Building
-          </a>
-        </div>
-      </nav>
 
       <section className="mx-auto max-w-7xl px-6 py-28">
         <div className="max-w-3xl">
